@@ -2,4 +2,4 @@
 *.class
 
 # Thư mục do extension VS Code tự tạo
-.github/
+*.github/
