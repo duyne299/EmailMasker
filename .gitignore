@@ -1,0 +1,5 @@
+# Bytecode do javac sinh ra
+*.class
+
+# Thư mục do extension VS Code tự tạo
+.github/
